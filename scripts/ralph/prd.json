@@ -1,0 +1,62 @@
+{
+  "project": "Todo App",
+  "goal": "Build a simple command-line todo app in Python with file persistence",
+  "userStories": [
+    {
+      "id": "story-1",
+      "title": "Add a todo item",
+      "description": "User can add a new todo item from the command line",
+      "acceptanceCriteria": [
+        "Running `python todo.py add 'Buy milk'` adds the item",
+        "The item is saved to todos.json",
+        "A confirmation message is printed"
+      ],
+      "passes": false
+    },
+    {
+      "id": "story-2",
+      "title": "List all todo items",
+      "description": "User can list all todo items with their status",
+      "acceptanceCriteria": [
+        "Running `python todo.py list` prints all todos",
+        "Each item shows its ID, status (done/pending), and text",
+        "If no todos exist, prints a friendly empty message"
+      ],
+      "passes": false
+    },
+    {
+      "id": "story-3",
+      "title": "Mark a todo as done",
+      "description": "User can mark a todo item as complete",
+      "acceptanceCriteria": [
+        "Running `python todo.py done 1` marks item with ID 1 as done",
+        "The updated status is saved to todos.json",
+        "Prints confirmation message"
+      ],
+      "passes": false
+    },
+    {
+      "id": "story-4",
+      "title": "Delete a todo item",
+      "description": "User can delete a todo item by ID",
+      "acceptanceCriteria": [
+        "Running `python todo.py delete 1` removes item with ID 1",
+        "The item is removed from todos.json",
+        "Prints confirmation message",
+        "Prints error if ID does not exist"
+      ],
+      "passes": false
+    },
+    {
+      "id": "story-5",
+      "title": "All tests pass",
+      "description": "The project has automated tests that verify all functionality",
+      "acceptanceCriteria": [
+        "A test_todo.py file exists",
+        "Running `python -m pytest test_todo.py` exits with code 0",
+        "Tests cover add, list, done, and delete commands"
+      ],
+      "passes": false
+    }
+  ]
+}

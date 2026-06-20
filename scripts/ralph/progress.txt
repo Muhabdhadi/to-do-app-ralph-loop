@@ -1,0 +1,4 @@
+# Ralph Loop Progress Log
+# Each iteration appends notes here so future sessions have context.
+# Format: [STORY story-N] STATUS - notes
+
