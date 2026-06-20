@@ -2,3 +2,10 @@
 # Each iteration appends notes here so future sessions have context.
 # Format: [STORY story-N] STATUS - notes
 
+[STORY story-1] PASS - Implemented add_todo in todo.py; `add 'Buy milk'` saves to todos.json + prints confirmation. Verified via CLI.
+[STORY story-2] PASS - list_todos prints id/status(done|pending)/text; friendly empty message when none. Verified via CLI.
+[STORY story-3] PASS - mark_done sets done=true, persists, prints confirmation. Verified via CLI.
+[STORY story-4] PASS - delete_todo removes by id, persists, confirms; prints error for missing id. Verified via CLI.
+[STORY story-5] PASS - test_todo.py has 10 tests covering add/list/done/delete; `pytest test_todo.py` exits 0 (10 passed).
+# ENV NOTE: `python`/`python3` resolve to the Windows Store stub on this machine; use `py -3.11` to run. A real CPython 3.11.4 exists at C:\Users\Hadi\AppData\Local\Programs\Python\Python311. Tests use a tmp file via monkeypatching todo.TODOS_FILE.
+
